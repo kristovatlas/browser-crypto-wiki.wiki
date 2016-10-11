@@ -13,6 +13,8 @@ Then:
 * The attacker controlled page (A.html) can open the page not vulnerable (B.html) and modify its DOM.
 * If the attacker controlled page (A.html) is opened by the page not vulnerable (B.html), the controlled page can modify the original page's DOM.
 
+As an example, see: https://github.com/kristovatlas/browser-crypto-wiki/tree/master/example-001
+
 References:
 * http://security.stackexchange.com/questions/80306/how-does-the-same-origin-policy-apply-between-browser-tabs
 
