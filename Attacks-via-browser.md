@@ -10,11 +10,17 @@ A user clicks a link on your webpage to open a new tab/window with a location th
 
 ## Same-origin modification
 
-A user clicks a link on your webpage to open a new tab/window on the same domain. That new tab/window can access the `location` of the original tab/window, referencing it via `window.opener.location`. It can also access (TODO: read/write?) the `document` of the original tab/window, referencing it via `window.opener.document`.
+A user clicks a link on your webpage to open a new tab/window on the same domain. That new tab/window can access the `location` of the original tab/window, referencing it via `window.opener.location`.
+
+References: 
+* https://mathiasbynens.github.io/rel-noopener/
 
 ## Cross-domain modification
 
 Click a link on any page to open a new tab/window. That new tab/window can modify the `location` of the original tab/window, even cross-domain, referencing it via `window.opener.location`.
+
+References:
+* https://mathiasbynens.github.io/rel-noopener/
 
 ## Replacement with data: URI
 
